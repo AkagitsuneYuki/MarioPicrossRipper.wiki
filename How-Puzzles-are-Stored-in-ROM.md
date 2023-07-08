@@ -22,3 +22,9 @@ Finally, if we separate each byte pair into different rows, we get this:
 
 ![image](https://github.com/AkagitsuneYuki/MarioPicrossRipper/assets/18540509/da59e575-e44e-4c05-aaa6-1590304043a5)
 
+As you can see, the bits match up perfectly with the solution.
+
+We can decode it using the following algorithm:
+![image](https://github.com/AkagitsuneYuki/MarioPicrossRipper/assets/18540509/ef763afc-ef80-4715-ba7b-071aef3d0d2f)
+
+_TODO: add an animation showing how the algorithm works._
