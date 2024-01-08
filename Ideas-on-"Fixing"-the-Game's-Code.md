@@ -1,4 +1,3 @@
-# Ideas on "Fixing" the Game's Code
 While reversing the game's code and developing this tool, I noticed a few things I would have done differently if I were the game's programmer. However, as I elaborated on these ideas of "fixing" the code, I also realized why they probably made the game the way they did in the first place. Let's start with the things they could have done instead and have no explanation as to why they didn't do them.
 ## Things the Devs Could Have Done but Didn't
 ### Nested Loops
